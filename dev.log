@@ -1,0 +1,11 @@
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.101.28:3000
+
+✓ Starting...
+✓ Ready in 824ms
+○ Compiling / ...
+ GET / 200 in 4.0s (compile: 3.8s, render: 217ms)
+⚠ Cross origin request detected from 192.168.101.28 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ GET /uploads 404 in 468ms (compile: 375ms, render: 93ms)
